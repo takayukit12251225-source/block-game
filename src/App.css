@@ -1,0 +1,21 @@
+.game-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  background: #000010;
+}
+
+.game-canvas {
+  display: block;
+  /* Scale down proportionally when viewport is smaller than 800×600 */
+  width: min(800px, calc(100vw - 16px), calc((100vh - 16px) * 800 / 600));
+  height: auto;
+  aspect-ratio: 800 / 600;
+  border: 1px solid #1a2a4a;
+  box-shadow:
+    0 0 40px rgba(50, 100, 255, 0.2),
+    0 0 80px rgba(50, 100, 255, 0.08);
+  cursor: default;
+}
